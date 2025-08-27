@@ -1,0 +1,44 @@
+body{
+    font-size: 10px;
+    font-family: sans-serif;
+}
+.topo{
+    border: 2px solid burlywood;
+    background-color: beige;
+    border-radius: 9px;
+}
+
+.topo h1{
+    color: blue;
+    text-align: center;
+    border-radius: 13px;
+    border-color: antiquewhite;
+}
+
+.menu{
+    list-style: none;
+    border: 2px solid bisque;
+    float: right;
+    border-radius: 9px;
+}
+
+.menu li{
+    position: relative;
+    float: left;
+    border-right: 1px solid black;
+}
+
+.menu li a{
+    color: black;
+    font-style: italic;
+    text-decoration: none;
+    padding: 5px 10px;
+    display: block;
+}
+
+.menu li a:hover{
+background: lightblue;
+color: black;
+box-shadow: 0 1px 80px 0 beige;
+text-shadow: 0px 0px 2px yellowgreen;
+}
