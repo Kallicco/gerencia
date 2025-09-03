@@ -1,0 +1,17 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.cad p{
+    font-size: 20px;
+    text-align: center;
+    border-color: solid lightblue;
+    background-color: beige;
+}
+
+.formulario{
+    font-size: 15px;
+    border: solid lightblue;
+    padding: 2px;
+
+}

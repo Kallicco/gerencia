@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+}
+
+.header{
+    padding: 20px;
+}
+
+.links{
+    display: inline;
+    margin-left: 550px;
+}
+
+.links a{
+    margin-left: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+.links a:hover{
+    color: blue;
+    border-top: 2px solid blue;
+    border-bottom: 2px solid blue;
+}
