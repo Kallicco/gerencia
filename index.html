@@ -1,67 +1,95 @@
-<!DOCTYPE ><!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>nossa pagina</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="./style/style3.css">
+
+    <title>Perfil Profissional</title>
 </head>
 <body>
-    <div>
-        <h1>minha primeria página</h1>
-        <p>essa é a minha primeira página web</p>
-    </div>
-<br>
-<div1>
-    <table>
-    <tr>
-        <th>nome</th>
-        <th>idade</th>
-        <th>cidade</th>
-    </tr>
-    <tr>
-        <td>Ana</td>
-        <td>19</td>
-        <td>Novo Airao</td>
-    </tr>
-    <tr>
-        <td>Bruno</td>
-        <td>39</td>
-        <td>Anavilhanas</td>
-    </tr>
-    </table>
-</div1>
-    <div2>
-        <form action="#">
-            <label for="nome">Nome:</label>
-            <input type="text" id="nome" name="nome" placeholder="digite seu nome, membro" required>
-            <br><br>
-            <label for="email">Email:</label>
-            <input type="text" id="email" name="email" placeholder="digite seu email" required>
-            <br><br>
-            <input type="submit" value="enviar"> 
-            <button>cadastrar usuario</button>
-        </form>
-    </div2>
+    <header class="bg-light p-3 d-flex justify-content-between align-items-center">
+        <span class="span1">Perfil</span>
+        <span class="span2">Profissional</span>
+        <section class="links">
+            <a href="#">Home</a>
+            <a href="#">Contato</a>
+            <a href="#" target="_top">Curriculo lattes</a>
+            <a href="#">Sobre</a>
+            <a href="#">Facebook</a>
+            <a href="www.youtube.com/@calillima2301">Youtube</a>
+        </section>
+    </header>
 
-    <div3>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
+    <main>
+        <div class="container mt-5">
+            <div class="row">
+                <section class="secao1">
+                    <h4>Olá</h4>
+                    <h2>Sejam Bem-Vindos:</h2>
+                    <h1>A página da Kalli ltda</h1>
+                    <p>Empresa estreiante na informática</p>
+                    <a href="" class="btn btn-info link-a-1">Saiba mais...</a>
+                    <a href="" class="btn btn-info link-a-2">Portifolio</a>
+                </section>
+                <div class="col">
+                    <section class="secao2">
+                        <div class="img">
+                            <img src="./imagens/6434c762a1fbd75d208215bab0909954.jpg" alt="Foto da Empresa">
+                        </div>
+                    
+                </div>
+            </div>
+        </div>
+        </section>
+    </main>
     
-        </nav>
-    </div3>
-
-<textarea name="" id="">mete bronca</textarea>
-
-<section>
-    <article>
-        <h2>Artigo, óleo de macaco</h2>
-        <p>O óleo de macaco é passado exatamente, nenhum minuto a mais nenhum minuto a menos as 00:00H (meia-noite)</p>
-    </article>
-</section>
-
+    <div class="rodape">
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-section about">
+                    <h2 class="logo"><span>Empresa</span> Kalli ltda</h2>
+                    <p>Empresa estreiante na informática</p>
+                    <div class="socials">
+                        <a href="#" target="_blank"><i class="fab fa-fabcebook-f"></i></a>
+                        <a href="" ><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h2>Links</h2>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Projeto</a></li>
+                        <li><a href="#">Dicas</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h2>Contato</h2>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i>Av. Almerinda Malaquias</li>
+                        <li><i class="fas fa-phone-alt"></i>+55 92 996560990</li>
+                        <li><i class="fas fa-envelope"></i>calil.lima.pereira@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section newsletter">
+                    <h2>Fique ligado...</h2>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Digite seu email" required>
+                        <button type="submit">Se inscrever</button>
+                    </form>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2025 Todos os direitos reservados a kalli.ltda</p>
+                    <button id="back-to-top"><i class="fas fa-arrow-up"></i></button>
+                </div>
+            </div>
+        </footer>
+    </div>
 </body>
 </html>
