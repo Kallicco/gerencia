@@ -1,3 +1,3 @@
 # Integrantes
 
-- Calil Lima
+- Calil Lima Pereira
