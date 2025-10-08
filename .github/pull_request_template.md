@@ -1,6 +1,6 @@
 ### Auditoria de Configuração – Checklist
 
-- [ ] feature/atividade
+- [ ] Branch correta(ex: feature... develop)
 - [ ] Commits seguem padrão definido
 - [ ] Pull Request revisado por pelo menos 1 membro
 - [ ] Pipeline de build/test executado com sucesso
